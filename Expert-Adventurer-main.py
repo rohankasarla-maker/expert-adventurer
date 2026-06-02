@@ -1,5 +1,7 @@
 import pygame
 
+import logging
+
 pygame.init()
 window = pygame.display.set_mode((500,500))
 
